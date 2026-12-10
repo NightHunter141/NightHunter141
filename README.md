@@ -123,9 +123,7 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download%20(1).gif" width="150" alt="Doctor Strange animated GIF" /> <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/thor.gif" width="110" alt="Thor animated GIF" />
-
-### THE WORK NEVER STOPS.
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download%20(1).gif" width="150" alt="Doctor Strange animated GIF" /> ### THE WORK NEVER STOPS.
 
 *Stay curious. Keep creating. Keep evolving.*
 
