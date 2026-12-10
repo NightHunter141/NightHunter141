@@ -1,119 +1,139 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0F14&height=230&section=header&text=NIGHTHUNTER&fontSize=64&fontColor=E6EDF3&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%2F%2F%20SOFTWARE%20DEVELOPMENT&descSize=13&descColor=8B949E&descAlignY=67" />
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/nighthunter-banner.svg" width="100%" alt="NightHunter141 — Software Development / Engineering / AI" />
 
 <br/>
 
-### Computer Science & Engineering Student
-
-Building useful software. Exploring systems. Learning by shipping projects.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1100&color=8BB9F9&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering+Student;Building+practical+software+projects;Exploring+full-stack+development+%26+AI" alt="Typing introduction" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square&logo=github)](https://github.com/NightHunter141)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-161B22?style=flat-square&logo=github)](https://github.com/NightHunter141?tab=repositories)
+<a href="https://github.com/NightHunter141"><img src="https://img.shields.io/badge/GitHub-NightHunter141-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+<img src="https://komarev.com/ghpvc/?username=NightHunter141&style=for-the-badge&color=334155&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 01 / ABOUT
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I'm a Computer Science and Engineering student interested in full-stack development, backend systems, and practical applications of AI.
+##  About
 
-I enjoy turning ideas into working software, learning how systems fit together, and improving through hands-on development.
+I'm a Computer Science & Engineering student interested in building useful software and understanding how products work behind the scenes.
+
+Most of my learning happens through projects — from web applications and backend systems to small AI and hardware experiments.
 
 - Currently building a member and team management platform.
-- Exploring backend architecture, databases, and full-stack workflows.
-- Interested in AI integration, OCR, and automation.
-- Focused on practical learning and steady improvement.
+- Exploring full-stack development and backend architecture.
+- Interested in practical AI integration, OCR, and automation.
+- Focused on learning fundamentals and improving through implementation.
 
-## 02 / TECHNOLOGIES
+</td>
+<td width="42%" valign="center">
 
-**LANGUAGES**
+<div align="center">
 
-![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
+### CURRENT FOCUS
 
-**FRAMEWORKS & WEB**
+**Full-Stack Development**
 
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=next.js&logoColor=FFFFFF)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=FFFFFF)
+Designing and building real applications.
 
-**DATABASES & TOOLS**
+<br/>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=74B9FF)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Arduino](https://img.shields.io/badge/Arduino-161B22?style=flat-square&logo=arduino&logoColor=00979D)
+**Backend & Data**
+
+APIs, databases, access control, and workflows.
+
+<br/>
+
+**Applied AI**
+
+Exploring OCR and useful AI-powered features.
+
+</div>
+
+</td>
+</tr>
+</table>
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-1F2937?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C"/>
+  <img src="https://img.shields.io/badge/Python-1F2937?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-1F2937?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-1F2937?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <br/>
+  <img src="https://img.shields.io/badge/React-1F2937?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-1F2937?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Flask-1F2937?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask"/>
+  <img src="https://img.shields.io/badge/HTML5-1F2937?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1F2937?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  <br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLite-1F2937?style=for-the-badge&logo=sqlite&logoColor=74B9FF" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Git-1F2937?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-1F2937?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Arduino-1F2937?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino"/>
+</p>
+
+<sub><i>Technologies used, explored, or currently being learned — not a claim of expertise in every tool.</i></sub>
 
 ---
 
-## 03 / SELECTED PROJECTS
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Herbalife Management System
+### 01 — Herbalife Management System
 
 A management platform in development for member records, team relationships, renewals, follow-ups, and customer check-up workflows.
 
-**Stack**  
-Next.js · TypeScript · Flask · PostgreSQL
+**Stack** · Next.js · TypeScript · Flask · PostgreSQL
 
-**Focus**  
-Role-based access, structured records, secure workflows, and OCR-assisted data entry.
+**Working on** · Role-based access, structured records, secure workflows, and OCR-assisted data entry.
 
-<sub>STATUS / IN DEVELOPMENT</sub>
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-2563EB?style=flat-square" alt="In development"/>
 
 </td>
 <td width="50%" valign="top">
 
-### RoutePulse
+### 02 — RoutePulse
 
 A delivery-time recommendation system using order and courier information to estimate ETAs, identify delay risks, and recommend delivery partners.
 
-**Stack**  
-React · Python · Flask · SQLite
+**Stack** · React · Python · Flask · SQLite
 
-**Focus**  
-ETA estimation, delay-risk analysis, and recommendations.
+**Focus** · ETA estimation, delay-risk analysis, and recommendations.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Fact Flix
+### 03 — Fact Flix
 
 A short-form educational content project exploring visual storytelling and AI-assisted production workflows.
 
-**Tools**  
-Python · AI APIs · Text-to-Speech
+**Tools** · Python · AI APIs · Text-to-Speech
 
-**Focus**  
-Research, scripting, voice generation, and video workflow experiments.
+**Focus** · Research, scripting, voice generation, and video workflow experiments.
 
 </td>
 <td width="50%" valign="top">
 
-### Footstep Energy Generation
+### 04 — Footstep Energy Generation
 
 An academic IoT project using piezoelectric sensors and an Arduino-based setup to demonstrate energy generation from footsteps.
 
-**Tools**  
-Arduino Nano · C/C++ · Piezo Sensors · LCD
+**Tools** · Arduino Nano · C/C++ · Piezo Sensors · LCD
 
-**Focus**  
-Embedded systems and hardware-software integration.
+**Focus** · Embedded systems and hardware-software integration.
 
 </td>
 </tr>
@@ -121,12 +141,16 @@ Embedded systems and hardware-software integration.
 
 ---
 
-## 04 / GITHUB
+## GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NightHunter141&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightHunter141&layout=compact&hide_border=true&bg_color=0B0F14&title_color=58A6FF&text_color=C9D1D9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NightHunter141&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8BB9F9&icon_color=8BB9F9&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightHunter141&layout=compact&hide_border=true&bg_color=0D1117&title_color=8BB9F9&text_color=C9D1D9" alt="Top languages"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=NightHunter141&hide_border=true&background=0D1117&ring=8BB9F9&fire=8BB9F9&currStreakLabel=8BB9F9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 </div>
 
@@ -134,8 +158,10 @@ Embedded systems and hardware-software integration.
 
 <div align="center">
 
-**LEARN WITH INTENT. BUILD WITH PURPOSE.**
+### LET'S BUILD SOMETHING USEFUL.
 
-<sub>Thanks for visiting.</sub>
+*Learn continuously. Build deliberately. Improve every iteration.*
+
+<a href="https://github.com/NightHunter141?tab=repositories">EXPLORE MY REPOSITORIES ↗</a>
 
 </div>
