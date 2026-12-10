@@ -8,7 +8,7 @@
   <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" alt="Deadpool greeting" width="180" />
   &nbsp;&nbsp;
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=E62429&width=560&lines=Hi%2C+I'm+Paritosh+Ruidas.;Developer+%7C+Creator+%7C+Tech+Explorer;Welcome+to+my+GitHub+universe." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&pause=1100&color=58A6FF&width=700&lines=Hi%2C+I'm+Paritosh+Ruidas.;Developer+%7C+Creator+%7C+Tech+Explorer;Welcome+to+my+GitHub+universe." alt="Typing SVG" />
   </a>
 </p>
 
