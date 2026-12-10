@@ -38,7 +38,7 @@ I'm passionate about building meaningful software, exploring emerging technologi
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 Herbalife Management System
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Isometric%20data%20analysis.gif" width="38" height="38" align="absmiddle" alt="" /> Herbalife Management System
 
 A team management platform focused on member records, downline relationships, renewals, follow-ups, payments, and customer check-up history.
 
