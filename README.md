@@ -13,7 +13,7 @@
 
 ---
 
-## 🕷️ About Me
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/spiderweb.gif" width="30" height="30" align="absmiddle" alt="" /> About Me
 
 <table>
 <tr>
@@ -32,7 +32,7 @@ I'm passionate about building meaningful software, exploring emerging technologi
 
 ---
 
-## 🧪 What I'm Building
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/programmer.gif" width="34" height="34" align="absmiddle" alt="" /> What I'm Building
 
 <table>
 <tr>
@@ -67,7 +67,7 @@ An educational short-video creation project exploring AI-assisted scripting, nar
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Footstep Energy Generation
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/thor-hammer.gif" width="28" height="28" align="absmiddle" alt="" /> Footstep Energy Generation
 
 An IoT project using piezoelectric sensors and Arduino to generate and monitor energy from footsteps.
 
@@ -79,7 +79,7 @@ An IoT project using piezoelectric sensors and Arduino to generate and monitor e
 
 ---
 
-## 🛠️ Tech Arsenal
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/gears.gif" width="32" height="32" align="absmiddle" alt="" /> Tech Arsenal
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,flask,postgres,sqlite,git,github,vscode,arduino&theme=dark" />
@@ -87,7 +87,7 @@ An IoT project using piezoelectric sensors and Arduino to generate and monitor e
 
 ---
 
-## 🌀 Exploring AI & Technology
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/robot.gif" width="32" height="32" align="absmiddle" alt="" /> Exploring AI & Technology
 
 <table>
 <tr>
@@ -106,7 +106,7 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 ---
 
-## 📊 GitHub Activity
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/performance.gif" width="32" height="32" align="absmiddle" alt="" /> GitHub Activity
 
 <div align="center">
 
@@ -123,7 +123,7 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download%20(1).gif" width="180" alt="Doctor Strange animated GIF" />
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download%20(1).gif" width="150" alt="Doctor Strange animated GIF" /> <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/thor.gif" width="110" alt="Thor animated GIF" />
 
 ### THE WORK NEVER STOPS.
 
