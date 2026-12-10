@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b18"/><stop offset=".55" stop-color="#0b1630"/><stop offset="1" stop-color="#11102b"/></linearGradient>
+ <linearGradient id="blue" x2="1"><stop stop-color="#4da3ff"/><stop offset="1" stop-color="#9b8cff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#3478d8" stop-opacity=".28"/><stop offset="1" stop-color="#3478d8" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6b9bd8" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1600" height="500" fill="url(#bg)"/><rect width="1600" height="500" fill="url(#grid)"/>
+<ellipse cx="1170" cy="240" rx="560" ry="360" fill="url(#halo)"/>
+<g fill="none" stroke="#4d8bd0" stroke-opacity=".18"><path d="M760 0L940 500M900 0L1080 500M1040 0L1220 500M1180 0L1360 500M1320 0L1500 500"/></g>
+<g font-family="monospace">
+ <text x="88" y="70" font-size="17" fill="#78b9ff" letter-spacing="2">SYSTEM ONLINE  /  DEVELOPER PROFILE</text>
+ <rect x="88" y="100" width="280" height="4" rx="2" fill="#4d9cff"/>
+ <text x="80" y="205" font-family="Arial,sans-serif" font-size="84" font-weight="800" fill="#f0f5ff">NIGHT</text>
+ <text x="80" y="290" font-family="Arial,sans-serif" font-size="84" font-weight="800" fill="url(#blue)">HUNTER</text>
+ <path d="M88 305H395" stroke="#5da7ff" stroke-width="2"/>
+ <text x="88" y="350" font-size="24" font-weight="bold" fill="#dce9ff" letter-spacing="3">NIGHTHUNTER141</text>
+ <text x="88" y="390" font-size="16" fill="#8da3c3" letter-spacing="3">CODE  /  CREATE  /  REPEAT</text>
+ <g font-size="13">
+  <rect x="88" y="420" width="110" height="32" rx="8" fill="#0b1930" stroke="#50b5ff"/><text x="103" y="441" fill="#7ccaff">PYTHON</text>
+  <rect x="214" y="420" width="110" height="32" rx="8" fill="#0b1930" stroke="#9b83ff"/><text x="240" y="441" fill="#b7a5ff">REACT</text>
+  <rect x="340" y="420" width="110" height="32" rx="8" fill="#0b1930" stroke="#56d4c1"/><text x="365" y="441" fill="#70e5d5">FLASK</text>
+ </g>
+</g>
+<!-- Terminal window -->
+<rect x="760" y="72" width="750" height="348" rx="18" fill="#071225" stroke="#4e8cce" stroke-opacity=".8" stroke-width="2"/>
+<path d="M760 90Q760 72 778 72H1492Q1510 72 1510 90V116H760Z" fill="#132441" stroke="#4e8cce" stroke-opacity=".5"/>
+<g><circle cx="790" cy="94" r="6" fill="#ff7185"/><circle cx="814" cy="94" r="6" fill="#ffc15f"/><circle cx="838" cy="94" r="6" fill="#57d7a0"/></g>
+<text x="880" y="100" font-family="monospace" font-size="15" fill="#a9c1e4">nighthunter@dev — ~/workspace</text>
+<g font-family="monospace" font-size="18">
+ <g fill="#55749d"><text x="785" y="154">01</text><text x="785" y="177">02</text><text x="785" y="200">03</text><text x="785" y="223">04</text><text x="785" y="246">05</text><text x="785" y="269">06</text><text x="785" y="292">07</text><text x="785" y="315">08</text><text x="785" y="338">09</text><text x="785" y="361">10</text></g>
+ <g fill="#8db4ff">
+ <text x="820" y="154">const</text><text x="820" y="177">async</text><text x="820" y="200">  await</text><text x="820" y="223">  await</text><text x="820" y="246">  return</text><text x="820" y="269">}</text><text x="820" y="292">class</text><text x="820" y="315">  constructor</text><text x="820" y="338">  status</text><text x="820" y="361">}</text></g>
+ <g fill="#c0d3ef">
+ <text x="882" y="154">app = createApplication();</text><text x="882" y="177">function buildFuture() {</text><text x="905" y="200">learn();</text><text x="905" y="223">build();</text><text x="905" y="246">innovation;</text><text x="882" y="292">NightHunter extends Developer {</text><text x="1010" y="315">super();</text><text x="1010" y="338">"always_learning";</text></g>
+ </g>
+<rect x="820" y="370" width="9" height="18" rx="2" fill="#66b5ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<!-- scanning light -->
+<rect x="770" y="120" width="720" height="2" fill="#64baff" opacity=".2"><animate attributeName="y" values="125;395;125" dur="4s" repeatCount="indefinite"/></rect>
+<!-- holographic coder silhouette -->
+<g opacity=".42" fill="#07152c" stroke="#5c9be0" stroke-opacity=".5" stroke-width="3">
+ <path d="M1055 225Q1060 115 1185 108Q1310 115 1320 230L1295 420H1080Z"/>
+ <ellipse cx="1188" cy="210" rx="70" ry="85" fill="#040a18"/>
+ <path d="M1130 202Q1188 160 1250 202" fill="none" stroke="#55baff" stroke-width="5" filter="url(#glow)"/>
+</g>
+<!-- API mini panel -->
+<rect x="1390" y="135" width="150" height="120" rx="12" fill="#0c1930" stroke="#8f7cff" stroke-opacity=".8"/>
+<text x="1406" y="163" font-family="monospace" font-size="17" font-weight="bold" fill="#b5a3ff">API</text>
+<g fill="#789aff"><rect x="1407" y="182" width="82" height="5" rx="2"/><rect x="1407" y="197" width="108" height="5" rx="2"/><rect x="1407" y="212" width="86" height="5" rx="2"/><rect x="1407" y="227" width="101" height="5" rx="2"/></g>
+<!-- animated data pulse -->
+<path d="M1160 390Q1180 370 1200 390T1240 390T1280 390T1320 390T1360 390T1400 390T1440 390T1480 390" fill="none" stroke="#56d8d0" stroke-width="2" opacity=".85">
+ <animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M1160 390Q1180 370 1200 390T1240 390T1280 390T1320 390T1360 390T1400 390T1440 390T1480 390;M1160 390Q1180 410 1200 390T1240 390T1280 390T1320 390T1360 390T1400 390T1440 390T1480 390;M1160 390Q1180 370 1200 390T1240 390T1280 390T1320 390T1360 390T1400 390T1440 390T1480 390"/>
+</path>
+<rect x="1115" y="410" width="400" height="54" rx="16" fill="#071225" stroke="#4bc7c4" stroke-opacity=".65"/>
+<text x="1180" y="443" font-family="monospace" font-size="13" fill="#77a8c7">BUILD STATUS</text>
+<circle cx="1307" cy="438" r="5" fill="#5ce6ad"><animate attributeName="opacity" values="1;.25;1" dur="1.3s" repeatCount="indefinite"/></circle>
+<text x="1320" y="444" font-family="monospace" font-size="15" font-weight="bold" fill="#67e7b1">RUNNING</text>
+<!-- drifting particles -->
+<g fill="#78bdff"><circle cx="690" cy="40" r="2"><animate attributeName="cy" values="40;470;40" dur="8s" repeatCount="indefinite"/></circle><circle cx="720" cy="310" r="2"><animate attributeName="cy" values="310;40;310" dur="6s" repeatCount="indefinite"/></circle><circle cx="1540" cy="300" r="2"><animate attributeName="cy" values="300;70;300" dur="7s" repeatCount="indefinite"/></circle><circle cx="1000" cy="30" r="2"><animate attributeName="cy" values="30;480;30" dur="9s" repeatCount="indefinite"/></circle></g>
+</svg>
