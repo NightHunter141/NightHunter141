@@ -4,32 +4,32 @@
 
 </div>
 
-<table>
-<tr>
-<td width="62%" valign="middle">
-
-<h1>Hey, I'm NIGHTHUNTER141 👋</h1>
-
-<h3>Developer • Creator • Tech Explorer</h3>
-
-<p>Building ideas into reality through code, creativity, and continuous learning.</p>
-
-<sub>CODE • CREATE • EXPLORE • REPEAT</sub>
-
-</td>
-<td width="38%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" width="100%" alt="Deadpool waving hello" />
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" alt="Deadpool greeting" width="180" />
+  &nbsp;&nbsp;
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=E62429&width=560&lines=Hi%2C+I'm+Paritosh+Ruidas.;Developer+%7C+Creator+%7C+Tech+Explorer;Welcome+to+my+GitHub+universe." alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
 ## 🕷️ About Me
 
+<table>
+<tr>
+<td width="68%" valign="middle">
+
 I'm passionate about building meaningful software, exploring emerging technologies, and turning creative ideas into practical solutions. I enjoy working across web development, backend engineering, and AI-powered applications, with a growing interest in automation and intelligent systems. Whether it's developing useful applications, experimenting with new technologies, or solving real-world problems through code, I'm always looking for better ways to build, create, and innovate.
+
+</td>
+<td width="32%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Into%20The%20Spider%20Verse%20by%20Chuan%C2%B2%20%23animation%20%23spiderman.gif" width="100%" alt="Spider-Man animated GIF" />
+
+</td>
+</tr>
+</table>
 
 ---
 
