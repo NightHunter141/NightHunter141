@@ -58,7 +58,7 @@ A delivery time recommendation system designed to estimate ETAs, identify delay 
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 Fact Flix
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/video.gif" width="34" height="34" align="absmiddle" alt="" /> Fact Flix
 
 An educational short-video creation project exploring AI-assisted scripting, narration, and visual storytelling.
 
