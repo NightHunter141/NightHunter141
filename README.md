@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/nighthunter-banner.svg" width="100%" alt="NightHunter — developer profile banner"/>
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/nighthunter-coding-banner.svg" width="100%" alt="NightHunter — developer profile banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=8BB9F9&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Engineering+Student;Learning+by+building+real+projects;Exploring+Full-Stack+Development+%26+AI" alt="Animated introduction"/>
 
