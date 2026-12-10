@@ -110,12 +110,10 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NightHunter141&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=9B7BFF&text_color=C9D1D9" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=NightHunter141&theme=tokyonight&hide_border=true&background=0D1117" />
 
 <br/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightHunter141&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
 
 </div>
 
