@@ -1,80 +1,132 @@
-<h1 align="center">Hey 👋 I'm Paritosh Ruidas</h1>
-<h3 align="center">Computer Science & Engineering Student | Aspiring Software Developer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="assets/nighthunter-coding-banner.svg" alt="NightHunter141 coding banner" width="100%" />
-</p>
+<img src="assets/nighthunter-coding-banner.svg" width="100%" alt="NightHunter141 cinematic coding banner" />
 
-## 📌 About Me
+<h1>⚡ NIGHTHUNTER141</h1>
+<h3>BUILDING IDEAS INTO REALITY</h3>
 
-- 🎓 B.Tech student in Computer Science & Engineering
-- 💻 Interested in backend development, full-stack applications, and AI
-- 🚀 I learn by building practical projects and experimenting with new technologies
-- 🌱 Currently improving my skills in Python, TypeScript, APIs, and database design
+<sub>CODE • CREATE • EXPLORE • REPEAT</sub>
 
-## 🚀 Featured Projects
+</div>
+
+---
+
+## 🕷️ About Me
+
+<table>
+<tr>
+<td width="66%" valign="middle">
+
+I'm passionate about building meaningful software, exploring emerging technologies, and turning creative ideas into practical solutions. I enjoy working across web development, backend engineering, and AI-powered applications, with a growing interest in automation and intelligent systems. Whether it's developing useful applications, experimenting with new technologies, or solving real-world problems through code, I'm always looking for better ways to build, create, and innovate.
+
+</td>
+<td width="34%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Into%20The%20Spider%20Verse%20by%20Chuan%C2%B2%20%23animation%20%23spiderman.gif" width="100%" alt="Spider-Man animated GIF" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧪 What I'm Building
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🧩 Herbalife Management System
-A team and member management platform currently in development.
-- Member/downline records, renewals, payments, and follow-ups
-- Customer check-up records and OCR-assisted data entry
-- Role-based access control
 
-**Tech:** Next.js · TypeScript · Flask · PostgreSQL
+A team management platform focused on member records, downline relationships, renewals, follow-ups, payments, and customer check-up history.
 
-### 🚚 RoutePulse — Delivery Time Recommendation System
-A delivery recommendation project that estimates arrival times and highlights potential delays.
-- ETA estimation and delay-risk analysis
-- Courier recommendation and route alternatives
+<sub>Next.js · TypeScript · Flask · PostgreSQL</sub>
 
-**Tech:** React · Python · Flask · SQLite
+</td>
+<td width="50%" valign="top">
+
+### 🚀 RoutePulse
+
+A delivery time recommendation system designed to estimate ETAs, identify delay risks, and recommend suitable delivery partners.
+
+<sub>React · Python · Flask · SQLite</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎬 Fact Flix
-An educational short-video project that presents interesting facts through visuals and narration.
 
-**Tech:** Python · AI APIs · Text-to-Speech
+An educational short-video creation project exploring AI-assisted scripting, narration, and visual storytelling.
 
-### ⚡ Footstep Energy Generation System
-An IoT project that uses piezoelectric sensors to generate energy from footsteps.
-- Arduino-based monitoring
-- Voltage and pressure display using an LCD
+<sub>Python · AI APIs · Text-to-Speech</sub>
 
-**Tech:** Arduino · C/C++ · Piezoelectric Sensors
+</td>
+<td width="50%" valign="top">
 
-## 🛠️ Languages & Tools
+### ⚡ Footstep Energy Generation
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
-</p>
+An IoT project using piezoelectric sensors and Arduino to generate and monitor energy from footsteps.
 
-## 📊 GitHub Stats
+<sub>Arduino · C/C++ · Sensors · LCD</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Arsenal
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NightHunter141&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=NightHunter141&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
+<img src="https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,flask,postgres,sqlite,git,github,vscode,arduino&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightHunter141&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+---
 
-## 🔗 Connect with Me
+## 🌀 Exploring AI & Technology
 
-<p align="center">
-  <a href="https://github.com/NightHunter141">
-    <img src="https://img.shields.io/badge/GitHub-NightHunter141-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-</p>
+<table>
+<tr>
+<td width="68%" valign="middle">
 
-<p align="center"><i>Keep learning. Keep building. Keep moving forward.</i></p>
+Curious about how AI can make everyday tools more useful. Exploring OCR, automation, AI-assisted workflows, and practical integrations that solve real problems.
+
+</td>
+<td width="32%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download.gif" width="100%" alt="Scarlet Witch animated GIF" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NightHunter141&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=9B7BFF&text_color=C9D1D9" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=NightHunter141&theme=tokyonight&hide_border=true&background=0D1117" />
+
+<br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightHunter141&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download%20(1).gif" width="180" alt="Doctor Strange animated GIF" />
+
+### THE WORK NEVER STOPS.
+
+*Stay curious. Keep creating. Keep evolving.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-NightHunter141-161B22?style=for-the-badge&logo=github)](https://github.com/NightHunter141)
+
+</div>
