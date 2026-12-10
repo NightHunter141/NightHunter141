@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Neon%20Cyberpunk%20Gamer%20Room%20Animation.gif" width="100%" alt="NightHunter141 animated neon cyberpunk banner" />
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Cyberpunk%20Gamer%20Room%20Animation.gif" width="100%" alt="NightHunter141 animated neon cyberpunk banner" />
 
 </div>
 
 <p align="center" style="display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;">
-  <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" alt="Deadpool waving hello" width="120" style="vertical-align: middle;" />
+  <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/giphy.gif" alt="Deadpool waving hello" width="120" style="vertical-align: middle;" />
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=8B5CF6&width=720&lines=Hi%2C+I'm+Paritosh+Ruidas.;Developer+%7C+Creator+%7C+Tech+Explorer;Welcome+to+my+GitHub+universe." alt="Typing SVG" style="vertical-align: middle;" />
   </a>
@@ -13,7 +13,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/spiderweb.gif" width="30" height="30" align="absmiddle" alt="" /> About Me
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/spiderweb.gif" width="30" height="30" align="absmiddle" alt="" /> About Me
 
 <table>
 <tr>
@@ -24,7 +24,7 @@ I'm passionate about building meaningful software, exploring emerging technologi
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Into%20The%20Spider%20Verse%20by%20Chuan%C2%B2%20%23animation%20%23spiderman.gif" width="100%" alt="Spider-Man animated GIF" />
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Into%20The%20Spider%20Verse%20by%20Chuan%C2%B2%20%23animation%20%23spiderman.gif" width="100%" alt="Spider-Man animated GIF" />
 
 </td>
 </tr>
@@ -32,13 +32,13 @@ I'm passionate about building meaningful software, exploring emerging technologi
 
 ---
 
-## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/programmer.gif" width="34" height="34" align="absmiddle" alt="" /> What I'm Building
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/programmer.gif" width="34" height="34" align="absmiddle" alt="" /> What I'm Building
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Isometric%20data%20analysis.gif" width="38" height="38" align="absmiddle" alt="" /> Herbalife Management System
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Isometric%20data%20analysis.gif" width="38" height="38" align="absmiddle" alt="" /> Herbalife Management System
 
 A team management platform focused on member records, downline relationships, renewals, follow-ups, payments, and customer check-up history.
 
@@ -47,7 +47,7 @@ A team management platform focused on member records, downline relationships, re
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Delivery%20Service-Delivery%20man.gif" width="38" height="38" align="absmiddle" alt="" /> RoutePulse
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Delivery%20Service-Delivery%20man.gif" width="38" height="38" align="absmiddle" alt="" /> RoutePulse
 
 A delivery time recommendation system designed to estimate ETAs, identify delay risks, and recommend suitable delivery partners.
 
@@ -58,7 +58,7 @@ A delivery time recommendation system designed to estimate ETAs, identify delay 
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/video.gif" width="34" height="34" align="absmiddle" alt="" /> Fact Flix
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/video.gif" width="34" height="34" align="absmiddle" alt="" /> Fact Flix
 
 An educational short-video creation project exploring AI-assisted scripting, narration, and visual storytelling.
 
@@ -67,7 +67,7 @@ An educational short-video creation project exploring AI-assisted scripting, nar
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/thor-hammer.gif" width="28" height="28" align="absmiddle" alt="" /> Footstep Energy Generation
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/thor-hammer.gif" width="28" height="28" align="absmiddle" alt="" /> Footstep Energy Generation
 
 An IoT project using piezoelectric sensors and Arduino to generate and monitor energy from footsteps.
 
@@ -79,7 +79,7 @@ An IoT project using piezoelectric sensors and Arduino to generate and monitor e
 
 ---
 
-## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/gears.gif" width="32" height="32" align="absmiddle" alt="" /> Tech Arsenal
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/gears.gif" width="32" height="32" align="absmiddle" alt="" /> Tech Arsenal
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,flask,postgres,sqlite,git,github,vscode,arduino&theme=dark" />
@@ -87,7 +87,7 @@ An IoT project using piezoelectric sensors and Arduino to generate and monitor e
 
 ---
 
-## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/robot.gif" width="32" height="32" align="absmiddle" alt="" /> Exploring AI & Technology
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/robot.gif" width="32" height="32" align="absmiddle" alt="" /> Exploring AI & Technology
 
 <table>
 <tr>
@@ -98,7 +98,7 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download.gif" width="100%" alt="Scarlet Witch animated GIF" />
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/download.gif" width="100%" alt="Scarlet Witch animated GIF" />
 
 </td>
 </tr>
@@ -106,7 +106,7 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 ---
 
-## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/performance.gif" width="32" height="32" align="absmiddle" alt="" /> GitHub Activity
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/performance.gif" width="32" height="32" align="absmiddle" alt="" /> GitHub Activity
 
 <div align="center">
 
@@ -123,7 +123,9 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/download%20(1).gif" width="150" alt="Doctor Strange animated GIF" /> ### THE WORK NEVER STOPS.
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/download%20(1).gif" width="150" alt="Doctor Strange animated GIF" />
+
+### THE WORK NEVER STOPS.
 
 *Stay curious. Keep creating. Keep evolving.*
 
