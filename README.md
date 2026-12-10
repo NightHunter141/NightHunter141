@@ -2,31 +2,34 @@
 
 <img src="assets/nighthunter-coding-banner.svg" width="100%" alt="NightHunter141 cinematic coding banner" />
 
-<h1>⚡ NIGHTHUNTER141</h1>
-<h3>BUILDING IDEAS INTO REALITY</h3>
+</div>
+
+<table>
+<tr>
+<td width="62%" valign="middle">
+
+<h1>Hey, I'm NIGHTHUNTER141 👋</h1>
+
+<h3>Developer • Creator • Tech Explorer</h3>
+
+<p>Building ideas into reality through code, creativity, and continuous learning.</p>
 
 <sub>CODE • CREATE • EXPLORE • REPEAT</sub>
 
-</div>
+</td>
+<td width="38%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" width="100%" alt="Deadpool waving hello" />
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🕷️ About Me
 
-<table>
-<tr>
-<td width="66%" valign="middle">
-
 I'm passionate about building meaningful software, exploring emerging technologies, and turning creative ideas into practical solutions. I enjoy working across web development, backend engineering, and AI-powered applications, with a growing interest in automation and intelligent systems. Whether it's developing useful applications, experimenting with new technologies, or solving real-world problems through code, I'm always looking for better ways to build, create, and innovate.
-
-</td>
-<td width="34%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Into%20The%20Spider%20Verse%20by%20Chuan%C2%B2%20%23animation%20%23spiderman.gif" width="100%" alt="Spider-Man animated GIF" />
-
-</td>
-</tr>
-</table>
 
 ---
 
