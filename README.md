@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/nighthunter-coding-banner.svg" width="100%" alt="NightHunter141 cinematic coding banner" />
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/Neon%20Cyberpunk%20Gamer%20Room%20Animation.gif" width="100%" alt="NightHunter141 animated neon cyberpunk banner" />
 
 </div>
 
