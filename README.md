@@ -4,18 +4,12 @@
 
 </div>
 
-<table>
-<tr>
-<td width="28%" align="center" valign="middle">
-  <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" alt="Deadpool greeting" width="180" />
-</td>
-<td width="72%" align="left" valign="middle">
+<p align="center" style="display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;">
+  <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/giphy.gif" alt="Deadpool waving hello" width="120" style="vertical-align: middle;" />
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&pause=1100&color=58A6FF&width=700&lines=Hi%2C+I'm+Paritosh+Ruidas.;Developer+%7C+Creator+%7C+Tech+Explorer;Welcome+to+my+GitHub+universe." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=29&pause=1000&color=8B5CF6&width=600&lines=Hi%2C+I'm+Paritosh+Ruidas.;Developer+%7C+Creator+%7C+Tech+Explorer;Welcome+to+my+GitHub+universe." alt="Typing SVG" style="vertical-align: middle;" />
   </a>
-</td>
-</tr>
-</table>
+</p>
 
 ---
 
