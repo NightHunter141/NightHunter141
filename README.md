@@ -110,7 +110,7 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 <div align="center">
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=NightHunter141&theme=tokyonight&hide_border=true&background=0D1117" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=NightHunter141&theme=tokyonight&hide_border=true&background=0D1117&v=2" />
 
 <br/>
 
