@@ -82,7 +82,7 @@ An IoT project using piezoelectric sensors and Arduino to generate and monitor e
 ## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/gears.gif" width="32" height="32" align="absmiddle" alt="" /> Tech Arsenal
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,flask,postgres,sqlite,git,github,vscode,arduino&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,flask,tailwind,postgres,sqlite,docker,git,github,vscode,arduino&theme=dark" />
 </p>
 
 ---
