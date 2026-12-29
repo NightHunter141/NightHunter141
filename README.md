@@ -156,13 +156,10 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 ---
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/chat%20(1).gif" width="58" alt="Chat animation" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00F5FF&center=true&vCenter=true&width=420&lines=Connect+with+me+via+%E2%9E%9C" alt="Connect with me via arrow" />
-
 <p align="center">
-  <a href="mailto:nighthunter00141@gmail.com"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/mail.gif" alt="Email" width="54" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://discord.com/users/1347264963466498150"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" alt="Discord" width="54" /></a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00F5FF&center=true&vCenter=true&width=420&lines=Connect+with+me+via+%E2%9E%9C" alt="Connect with me via arrow" />&nbsp;&nbsp;
+  <a href="mailto:nighthunter00141@gmail.com"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/mail.gif" alt="Email" width="48" /></a>&nbsp;&nbsp;
+  <a href="https://discord.com/users/1347264963466498150"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" alt="Discord" width="48" /></a>
 </p>
 
 </div>
