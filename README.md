@@ -157,12 +157,15 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 ## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/chat.gif" width="38" height="38" align="absmiddle" alt="" /> Connect With Me
 
-<div align="center">
-
-<a href="mailto:nighthunter00141@gmail.com"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/mail.gif" width="52" align="absmiddle" alt="Email" /></a>
-[![Email](https://img.shields.io/badge/Gmail-nighthunter00141%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nighthunter00141@gmail.com)
-
-<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" width="72" align="absmiddle" alt="Discord" />
-![Discord](https://img.shields.io/badge/Discord-zerodayhunter-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-
-</div>
+<table>
+<tr>
+<td align="center" valign="middle" width="50%">
+<a href="mailto:nighthunter00141@gmail.com"><img src="https://img.shields.io/badge/Gmail-nighthunter00141%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email nighthunter00141@gmail.com" /></a>
+</td>
+<td align="center" valign="middle" width="50%">
+<a href="https://discord.com/users/1347264963466498150"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" width="58" alt="Discord" /></a>
+<br/>
+<a href="https://discord.com/users/1347264963466498150"><img src="https://img.shields.io/badge/Discord-zerodayhunter-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord zerodayhunter" /></a>
+</td>
+</tr>
+</table>
