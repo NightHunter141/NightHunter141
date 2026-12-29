@@ -157,4 +157,8 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/chat.gif" width="38" height="38" align="absmiddle" alt="" />
 
-## Connect With Me <a href="mailto:nighthunter00141@gmail.com"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/mail.gif" width="42" height="42" align="absmiddle" alt="Email" /></a> <a href="https://discord.com/users/1347264963466498150"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" width="42" height="42" align="absmiddle" alt="Discord" /></a>
+<p align="center" style="margin: 8px 0 4px 0;">
+  <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/chat.gif" width="34" height="34" alt="" />
+</p>
+
+## Connect With Me <a href="mailto:nighthunter00141@gmail.com"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/mail.gif" width="38" height="38" align="absmiddle" alt="Email" /></a> <a href="https://discord.com/users/1347264963466498150"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" width="38" height="38" align="absmiddle" alt="Discord" /></a>
