@@ -96,11 +96,13 @@ An installable, offline-friendly product billing and invoice PWA featuring a 57-
 
 <table>
 <tr>
-<td width="92%" valign="middle" align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,flask,tailwind,postgres,sqlite,docker,vite,cloudflare,git,github,vscode,arduino&perline=19&size=40&theme=dark" />
-</td>
-<td width="8%" valign="middle" align="right">
-  <img src="./assets/gemini-svg.svg" width="40" height="40" alt="IndexedDB" />
+<td>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,flask,tailwind,postgres,sqlite,docker,vite,cloudflare&perline=15&size=48&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&perline=4&size=48&theme=dark" /><img src="./assets/gemini-svg.svg" width="48" height="48" alt="IndexedDB" />
+</p>
 </td>
 </tr>
 </table>
