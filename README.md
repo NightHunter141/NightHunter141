@@ -84,7 +84,7 @@ An installable, offline-friendly product billing and invoice PWA featuring a 57-
 
 <sub>React · TypeScript · Vite · Tailwind CSS · PWA · Cloudflare Workers</sub>
 
-[Live Demo](https://wellnessbridge-calc.buildwithnight.workers.dev/) · [Repository](https://github.com/NightHunter141/wellnessbridge-calc)
+[Live Demo](https://wellnessbridge-calc.buildwithnight.workers.dev/)
 
 </td>
 </tr>
