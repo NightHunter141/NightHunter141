@@ -94,16 +94,10 @@ An installable, offline-friendly product billing and invoice PWA featuring a 57-
 
 ## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/gears.gif" width="32" height="32" align="absmiddle" alt="" /> Tech Arsenal
 
-<table width="100%">
-  <tr>
-    <td align="left" valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,flask,tailwind,postgres,sqlite,docker,vite,cloudflare,git,github,vscode,arduino&theme=dark" />
-    </td>
-    <td align="right" valign="middle">
-      <img src="./assets/gemini-svg.svg" height="48" alt="IndexedDB" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,flask,tailwind,postgres,sqlite,docker,vite,cloudflare,git,github,vscode,arduino&theme=dark" />
+  <img src="./assets/gemini-svg.svg" height="48" alt="IndexedDB" align="absmiddle" />
+</p>
 ---
 
 ## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/robot.gif" width="32" height="32" align="absmiddle" alt="" /> Exploring AI & Technology
