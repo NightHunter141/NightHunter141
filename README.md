@@ -78,7 +78,7 @@ An IoT project using piezoelectric sensors and Arduino to generate and monitor e
 <tr>
 <td colspan="2" valign="top">
 
-### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Delivery%20Service-Delivery%20man.gif" width="38" height="38" align="absmiddle" alt="" /> WellnessBridge Calc
+### <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/invoice.gif" width="38" height="38" align="absmiddle" alt="" /> WellnessBridge Calc
 
 An installable, offline-friendly product billing and invoice PWA featuring a 57-product catalogue, Full MRP billing, official discount tiers, and PDF invoice generation.
 
