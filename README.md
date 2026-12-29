@@ -155,11 +155,14 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 
 ---
 
-## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/connect.gif" width="32" height="32" align="absmiddle" alt="" /> Connect With Me
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/chat.gif" width="38" height="38" align="absmiddle" alt="" /> Connect With Me
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-nighthunter00141%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nighthunter00141@gmail.com)
+<a href="mailto:nighthunter00141@gmail.com"><img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/mail.gif" width="52" align="absmiddle" alt="Email" /></a>
+[![Email](https://img.shields.io/badge/Gmail-nighthunter00141%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nighthunter00141@gmail.com)
+
+<img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/Neon%20Discord%20Orb%20Energy%20Loop.gif" width="72" align="absmiddle" alt="Discord" />
 ![Discord](https://img.shields.io/badge/Discord-zerodayhunter-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 </div>
