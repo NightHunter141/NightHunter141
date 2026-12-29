@@ -98,7 +98,7 @@ An installable, offline-friendly product billing and invoice PWA featuring a 57-
 <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css,react,nextjs,flask,tailwind,postgres,sqlite,docker,vite,cloudflare,git,github,vscode,arduino&theme=dark" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IndexedDB-Browser%20Database-3178C6?style=flat-square" alt="IndexedDB" />
+  <img src="./assets/gemini-svg.svg" height="48" alt="IndexedDB" />
 </p>
 </p>
 
