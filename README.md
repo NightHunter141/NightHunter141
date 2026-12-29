@@ -151,3 +151,15 @@ Curious about how AI can make everyday tools more useful. Exploring OCR, automat
 [![GitHub](https://img.shields.io/badge/GitHub-NightHunter141-161B22?style=for-the-badge&logo=github)](https://github.com/NightHunter141)
 
 </div>
+
+
+---
+
+## <img src="https://raw.githubusercontent.com/NightHunter141/NightHunter141/main/assets/connect.gif" width="32" height="32" align="absmiddle" alt="" /> Connect With Me
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-nighthunter00141%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nighthunter00141@gmail.com)
+![Discord](https://img.shields.io/badge/Discord-zerodayhunter-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+</div>
